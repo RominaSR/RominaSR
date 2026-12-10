@@ -1,6 +1,6 @@
 ### Hi, I'm Romina 👋
 
-**Cybersecurity.** Master's in Cybersecurity (ESD, Paris) · PhD with research in computer music.
+**Cybersecurity.** Master's in Cybersecurity (ESD, Paris) · PhD with research in computer music (Université Côte d'Azur).
 
 Penetration testing · Active Directory attack and hardening · vulnerability assessment and remediation · secure web development
 
