@@ -3,6 +3,7 @@
 **Cybersecurity and computer music.** Master's in Cybersecurity (ESD, Paris) · PhD with research in computer music.
 
 🔐 **Security:** penetration testing, Active Directory attack and hardening, vulnerability assessment, secure web development
+
 🎼 **Music and research:** conductor, composer and pianist; sonification of plant and biological signals
 
 ---
