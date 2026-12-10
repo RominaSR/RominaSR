@@ -22,7 +22,7 @@ Penetration testing · Active Directory attack and hardening · vulnerability as
 
 #### 🎼 Beyond security
 
-Conductor, composer and pianist. I also turn biological signals into sound:
+Conductor, composer and pianist. I also turn biosignals into sound:
 [Listening to eight plants](https://plant-sonification.pages.dev) (plant electrophysiology, in the browser) ·
 [bio-data-music-portrait](https://github.com/RominaSR/bio-data-music-portrait) ·
 [world-music-explorer](https://world-music-explorer.pages.dev)
