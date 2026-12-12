@@ -10,6 +10,7 @@ Penetration testing · Active Directory attack and hardening · vulnerability as
 
 | Project | What it shows |
 |---|---|
+| [**q-ready-lab**](https://github.com/RominaSR/q-ready-lab) | Post-quantum readiness audit: **21 controls sourced from ANSSI, BSI, NIST, NSA, ETSI and EU texts**, Mosca's theorem, dated migration roadmap, and a TLS, SSH and code scanner that produces a CycloneDX CBOM. [Live](https://rominasr.github.io/q-ready-lab/) |
 | [**ad-hardening-lab**](https://github.com/RominaSR/ad-hardening-lab) | Five Active Directory attacks (NTLM relay, LSASS dump, WMI, RDP hijack, Pass-the-Hash), each **proved, hardened with GPOs and verified** |
 | [**pentesting-labs**](https://github.com/RominaSR/pentesting-labs) | 26 lab assessments: scoping and rules of engagement, OSINT, web, Windows and AD, pivoting, ICS |
 | [**nessus-vulnerability-report**](https://github.com/RominaSR/nessus-vulnerability-report) | Credentialed Nessus scans of a workstation: **19 critical and high findings down to 0**, EPSS-based prioritisation, residual risks, ISO 27001 and CIS Controls mapping |
