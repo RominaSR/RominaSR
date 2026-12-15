@@ -12,12 +12,13 @@ Penetration testing · Active Directory attack and hardening · vulnerability as
 |---|---|
 | [**q-ready-lab**](https://github.com/RominaSR/q-ready-lab) | Post-quantum readiness audit: **21 controls sourced from ANSSI, BSI, NIST, NSA, ETSI and EU texts**, Mosca's theorem, dated migration roadmap, and a TLS, SSH and code scanner that produces a CycloneDX CBOM. [Live](https://rominasr.github.io/q-ready-lab/) |
 | [**ad-hardening-lab**](https://github.com/RominaSR/ad-hardening-lab) | Five Active Directory attacks (NTLM relay, LSASS dump, WMI, RDP hijack, Pass-the-Hash), each **proved, hardened with GPOs and verified** |
+| [**ad-security-audit-lab**](https://github.com/RominaSR/ad-security-audit-lab) | Windows Server 2025 domain built behind a segmented OPNsense firewall, then audited with PingCastle: **risk score from 45 to 5**, eleven rules fixed with GPOs and PowerShell, each verified |
 | [**pentesting-labs**](https://github.com/RominaSR/pentesting-labs) | 26 lab assessments: scoping and rules of engagement, OSINT, web, Windows and AD, pivoting, ICS |
 | [**nessus-vulnerability-report**](https://github.com/RominaSR/nessus-vulnerability-report) | Credentialed Nessus scans of a workstation: **19 critical and high findings down to 0**, EPSS-based prioritisation, residual risks, ISO 27001 and CIS Controls mapping |
 | [**network-vulnerability-scanner**](https://github.com/RominaSR/network-vulnerability-scanner) | Flask + Nmap scanner, hardened against argument injection (CWE-88), with tests and CI |
 | [**pentest-compass**](https://github.com/RominaSR/pentest-compass) | An interactive guide to offensive security, built on four ways an access decision can fail. [Live](https://rominasr.github.io/pentest-compass/) |
 
-**Tools:** Nmap · Nessus · Metasploit · BloodHound · Impacket · Responder · Python · Bash · PowerShell · JavaScript · Git · Cloudflare
+**Tools:** Nmap · Nessus · Metasploit · BloodHound · PingCastle · Impacket · Responder · Python · Bash · PowerShell · JavaScript · Git · Cloudflare
 
 ---
 
